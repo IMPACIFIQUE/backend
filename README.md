@@ -8,7 +8,6 @@ A REST API for a stock management system, built with Node.js, Express and MongoD
 - Logout that blocks the used token
 - Manager routes for managing records
 - User routes for daily records
-- Seed script to add starting data
 
 ## Project Structure
 
